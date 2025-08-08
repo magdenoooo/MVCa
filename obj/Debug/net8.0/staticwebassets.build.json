@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "nsc7itCAdPIqX/Ia7eCQaafHdntu7QRU1XmbgT8vsW8=",
+  "Source": "StudentManagement",
+  "BasePath": "_content/StudentManagement",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "StudentManagement\\wwwroot",
+      "Source": "StudentManagement",
+      "ContentRoot": "C:\\Users\\Magdy\\Downloads\\MVCa.csproj\\MVCa.csproj\\wwwroot\\",
+      "BasePath": "_content/StudentManagement",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Magdy\\Downloads\\MVCa.csproj\\MVCa.csproj\\wwwroot\\css\\site.css",
+      "SourceId": "StudentManagement",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Magdy\\Downloads\\MVCa.csproj\\MVCa.csproj\\wwwroot\\",
+      "BasePath": "_content/StudentManagement",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\Magdy\\Downloads\\MVCa.csproj\\MVCa.csproj\\wwwroot\\js\\site.js",
+      "SourceId": "StudentManagement",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Magdy\\Downloads\\MVCa.csproj\\MVCa.csproj\\wwwroot\\",
+      "BasePath": "_content/StudentManagement",
+      "RelativePath": "js/site.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    }
+  ]
+}
